@@ -1,3 +1,6 @@
+Sources in this repository are coming from publicly available sources: public GIT repositories or Open Source packages released by vendors (as part of Open Source compliance). As derivative work of Linux kernel, they are licensed as GPLv2.
+
+List of branches and where there are coming from:
 * android-samsung-aries-android-samsung-2.6.35
 * android-samsung-aries-android-samsung-3.0-ics
 * android-samsung-aries-cm-11.0
