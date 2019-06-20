@@ -20,6 +20,12 @@ List of branches and where there are coming from:
   * branch: android-samsung-3.0-ics
 * insignal/arndale-octa-jb_mr1.1
   * Dump from: http://git.insignal.co.kr/insignal/arndale_octa-jb_mr1.1/kernel/
+* linaro-samsung/android-3.9-tracking-android-arndale-exynos5250
+  * https://git.linaro.org/landing-teams/working/samsung/kernel.git
+  * branch: tracking-android-arndale
+* linaro-samsung/android-3.14-tracking-android-arndale-octa-exynos5420
+  * https://git.linaro.org/landing-teams/working/samsung/kernel.git
+  * branch: tracking-android-arndale_octa
 * linaro-samsung/llct-arndale-octa-core-support-3.14-exynos5420
   * https://git.linaro.org/landing-teams/working/samsung/kernel.git
   * branch: llct/arndaleocta-core-support
